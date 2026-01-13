@@ -1,7 +1,7 @@
-Kirjuta oma nimi:
+Kirjuta oma nimi:Danil
 
 1. EXCELI ÜLESANNE
-
+=KESKMINE(C4:C9)
 Kirjuta käsk lahtrite C4 kuni C9 keskmise saamiseks
 
 2. EXCELI ÜLESANNE
