@@ -16,6 +16,7 @@ git branch -d haru_nimi
 4. GIT CMD
 Kirjutage käsk GIT-i muudatuste kinnitamiseks
 git commit -m "Kirjeldus"
-5. EXCELI ÜLESANNE
 
+5. EXCELI ÜLESANNE
 Kirjuta käsk pii korrutamiseks ruudu E2-ga
+=PI()*E2
