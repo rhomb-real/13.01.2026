@@ -11,7 +11,7 @@ Kirjuta käsk, mis asendab lahtri B2 väärtusega "Suur", kui selles on arv suur
 3. GIT CMD
 
 Kirjutage haru kustutamise käsk
-
+git branch -d haru_nimi
 4. GIT CMD
 
 Kirjutage käsk GIT-i muudatuste kinnitamiseks
