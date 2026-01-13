@@ -7,15 +7,16 @@ Kirjuta käsk lahtrite C4 kuni C9 keskmise saamiseks
 2. EXCELI ÜLESANNE
 
 Kirjuta käsk, mis asendab lahtri B2 väärtusega "Suur", kui selles on arv suurem kui 5, ja väärtusega "Väike", kui see pole nii.
-
+=KUI(B2>5;"Suur";"Väike")
 3. GIT CMD
 
 Kirjutage haru kustutamise käsk
+git branch -d haru_nimi
 
 4. GIT CMD
-
 Kirjutage käsk GIT-i muudatuste kinnitamiseks
+git commit -m "Kirjeldus"
 
 5. EXCELI ÜLESANNE
-
 Kirjuta käsk pii korrutamiseks ruudu E2-ga
+=PI()*E2
