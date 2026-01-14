@@ -17,6 +17,8 @@ Vastus 2. =IF(B2>5,"Suur","Väike")
 
 Kirjutage haru kustutamise käsk
 
+Vastus 3. git branch -d haru_nimi
+
 4. GIT CMD
 
 Kirjutage käsk GIT-i muudatuste kinnitamiseks
