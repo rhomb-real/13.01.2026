@@ -28,3 +28,5 @@ Vastus 4. git commit -m "Kirjelduse tekst"
 5. EXCELI ÜLESANNE
 
 Kirjuta käsk pii korrutamiseks ruudu E2-ga
+
+Vastus 5.=PI()*E2^2
