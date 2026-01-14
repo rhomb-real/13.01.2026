@@ -23,6 +23,8 @@ Vastus 3. git branch -d haru_nimi
 
 Kirjutage käsk GIT-i muudatuste kinnitamiseks
 
+Vastus 4. git commit -m "Kirjelduse tekst"
+
 5. EXCELI ÜLESANNE
 
 Kirjuta käsk pii korrutamiseks ruudu E2-ga
