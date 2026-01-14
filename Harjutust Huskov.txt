@@ -11,6 +11,8 @@ Vastus 1. =AVERAGE(C4:C9)
 
 Kirjuta käsk, mis asendab lahtri B2 väärtusega "Suur", kui selles on arv suurem kui 5, ja väärtusega "Väike", kui see pole nii.
 
+Vastus 2. =IF(B2>5,"Suur","Väike")
+
 3. GIT CMD
 
 Kirjutage haru kustutamise käsk
