@@ -5,6 +5,8 @@ Kirjuta oma nimi:Veronika
 
 Kirjuta käsk lahtrite C4 kuni C9 keskmise saamiseks
 
+Vastus 1. =AVERAGE(C4:C9)
+
 2. EXCELI ÜLESANNE
 
 Kirjuta käsk, mis asendab lahtri B2 väärtusega "Suur", kui selles on arv suurem kui 5, ja väärtusega "Väike", kui see pole nii.
